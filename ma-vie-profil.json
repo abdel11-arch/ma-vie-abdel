@@ -1,0 +1,13 @@
+{
+  "app": "ma-vie",
+  "kind": "profile",
+  "salary": { "amount": 1500, "name": "Salaire" },
+  "subscriptions": [
+    { "name": "Assurance voiture (LCL)", "amount": 97.40, "frequency": "monthly", "categoryId": "car", "account": "lcl" },
+    { "name": "Fitness Park", "amount": 25.00, "frequency": "weeks4", "categoryId": "sport", "match": "fitness park" },
+    { "name": "Frais LCL", "amount": 2.25, "frequency": "monthly", "categoryId": "subscriptions", "account": "lcl" },
+    { "name": "Orange", "amount": 26.98, "frequency": "monthly", "categoryId": "subscriptions", "match": "orange" },
+    { "name": "Google One", "amount": 10.99, "frequency": "monthly", "categoryId": "subscriptions" },
+    { "name": "Apple (iCloud)", "amount": 2.99, "frequency": "monthly", "categoryId": "subscriptions" }
+  ]
+}
